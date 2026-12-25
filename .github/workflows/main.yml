@@ -1,0 +1,57 @@
+name: 每周更新书源
+
+on:
+  schedule:
+    # 每周一 02:17 UTC = 北京时间周一 10:17（避开整点高峰）
+    - cron: "17 2 * * 1"
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: "是否探活（取消勾选则只抓取清洗）"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 单元测试（不联网）
+        run: python -m unittest discover -s tests -v
+
+      - name: 抓取、清洗、探活
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.probe }}" = "false" ]; then
+            python scripts/update_sources.py --no-probe
+          else
+            python scripts/update_sources.py
+          fi
+
+      - name: 有变更才提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist data
+          if git diff --cached --quiet; then
+            echo "本周无变更，不提交。"
+            exit 0
+          fi
+          TOTAL=$(python -c "import json; print(json.load(open('dist/report.json', encoding='utf-8')).get('total', '?'))")
+          DATE=$(date -u +%Y-%m-%d)
+          git commit -m "chore: 每周书源更新 ${DATE}（共 ${TOTAL} 条）"
+          git push
