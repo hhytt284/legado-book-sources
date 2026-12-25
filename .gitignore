@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 临时文件
+*.tmp
+*.swp
+*~
+.DS_Store
+
+# 注意：dist/（合集与报告）和 data/state.json（探活历史）必须入库，
+# 它们是每周自动更新的基线，不要忽略。
