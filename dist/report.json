@@ -1,1 +1,46 @@
-{"added_count":0,"note":"占位文件，首次运行 scripts/update_sources.py 后会被真实报告覆盖。","previous_total":0,"probe_sites":{},"removed_count":0,"total":0,"updated_at":null,"upstreams":[]}
+{
+ "updated_at": "2026-12-25T01:11:18Z",
+ "total": 712,
+ "previous_total": 0,
+ "added_count": 712,
+ "removed_count": 0,
+ "probe_sites": {
+  "restricted": 56,
+  "ok": 399,
+  "dead": 48,
+  "unknown": 246
+ },
+ "upstreams": [
+  {
+   "name": "tickmao/Novel 精选版",
+   "url": "https://cdn.jsdelivr.net/gh/tickmao/Novel@master/sources/legado/full.json",
+   "fetched": 387,
+   "kept": 385
+  },
+  {
+   "name": "XIU2/Yuedu 精品书源",
+   "url": "https://bitbucket.org/xiu2/yuedu/raw/master/shuyuan",
+   "fetched": 22,
+   "kept": 22
+  },
+  {
+   "name": "liufuyou/read YCK 小说源",
+   "url": "https://raw.githubusercontent.com/liufuyou/read/main/sources/yck-novel.json",
+   "fetched": 267,
+   "kept": 259
+  },
+  {
+   "name": "liufuyou/read Yiove 小说源",
+   "url": "https://raw.githubusercontent.com/liufuyou/read/main/sources/yiove-novel.json",
+   "fetched": 714,
+   "kept": 713
+  },
+  {
+   "name": "custom/twkan.json",
+   "url": "",
+   "fetched": 1,
+   "kept": 1
+  }
+ ],
+ "content_hash": "21c7748f4732de357ebce3a09ad41d92adf2ff88c22ac8ac52297b2630db81a5"
+}

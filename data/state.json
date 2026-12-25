@@ -1,1 +1,6547 @@
-{}
+{
+ "https://www.kushuge.com": {
+  "name": "酷书阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.miaobige.cc": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.7kbook.com": {
+  "name": "去看小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.samsbook.com": {
+  "name": "神马小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.yjxsw.com": {
+  "name": "永久小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.silukezw.com": {
+  "name": "思路客",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.rulianshi.cc": {
+  "name": "殓师灵异",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.nunubook.com": {
+  "name": "努努书坊",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.suixkan.com": {
+  "name": "阅友小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "http://www.aixiashu.info": {
+  "name": "爱下书网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.xyetianlian.com": {
+  "name": "小说阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.ygzww.com": {
+  "name": "阳光中文网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.rulianshi.org": {
+  "name": "关于小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.2kk.la": {
+  "name": "爱看小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.deqitxt.com": {
+  "name": "得奇小说网二零二六一零二八",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wenxuebank.com": {
+  "name": "文学资料网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.kxdu.net": {
+  "name": "开心文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.kk169.com": {
+  "name": "穿越小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.dbxsn.com": {
+  "name": "独步小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://api.midureader.com": {
+  "name": "米读小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://minipapi.sfacg.com": {
+  "name": "菠萝包轻小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "https://www.ybswa.com": {
+  "name": "夜伴书屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.qingrenyouxi.com": {
+  "name": "情人游戏",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://fiction.fengduxiaoshuo.com": {
+  "name": "疯读小说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.wtzw.com": {
+  "name": "梧桐中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.yunxuange.cc": {
+  "name": "云轩阁小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.1616ys.com": {
+  "name": "一流书院",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.tshu8.com": {
+  "name": "天书小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.jpxs123.cc": {
+  "name": "精品小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.conglianhao.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.mxjtedu.com": {
+  "name": "梦想家文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://b.faloo.com": {
+  "name": "飞卢小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.biquges123.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://touchlife.cootekservice.com": {
+  "name": "疯读小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.swsk.org": {
+  "name": "空白小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://sudugu520.com": {
+  "name": "速读谷",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.35ge.info": {
+  "name": "三五小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.vipreading.com": {
+  "name": "小说推荐网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "TimeoutError",
+  "consecutive_dead": 0
+ },
+ "https://www.talebed.com": {
+  "name": "洋柿子",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.shumw.com": {
+  "name": "书满屋网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.shufahouse.com": {
+  "name": "红叶书斋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://luoxiadushu.com": {
+  "name": "落霞小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.wanwx.com": {
+  "name": "玩文学小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.aixiawx.com": {
+  "name": "爱下书吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://sma.yueyouxs.com": {
+  "name": "阅友小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "http://www.aixiashu.net": {
+  "name": "爱下书小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.bimidu.com": {
+  "name": "笔迷读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.bixiange.top": {
+  "name": "笔仙阁网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.qiqixs.info": {
+  "name": "手机版平板电子书网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.qiqixs.la": {
+  "name": "平板电子网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.bookshuku.org": {
+  "name": "电子书图书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.oneceng.com": {
+  "name": "万层中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://appi.kuwo.cn": {
+  "name": "酷嗯小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.4yt.net": {
+  "name": "四月天网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.kk169.net": {
+  "name": "穿越小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.wxscs.com": {
+  "name": "万象书城",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.dingdian888.com": {
+  "name": "顶点小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://api.sfacg.com": {
+  "name": "菠萝包轻小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "https://www.auwxw.com": {
+  "name": "文学网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.geged.org": {
+  "name": "格格党",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://qmbook.taoyuewenhua.net": {
+  "name": "全免小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.ihuaben.com": {
+  "name": "话本小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.po5.net": {
+  "name": "五二书库",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://b.faloo.com男生标签": {
+  "name": "飞卢男生标签",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://qbtr.cc": {
+  "name": "全本同人",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.linovel.net": {
+  "name": "轻之文库（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.fbook.net": {
+  "name": "天下书盟",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.aixiawx.com": {
+  "name": "爱下书嘚",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.bqquge.org": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.xiangtxsw.com": {
+  "name": "乡土小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.qbtr.cc": {
+  "name": "全本同人",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.kxwx.org": {
+  "name": "开心文学网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://spudnovel.com": {
+  "name": "土豆小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.xs52.info": {
+  "name": "五二小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://jiuxiaozw.com": {
+  "name": "九霄中文网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.yetianlian.com": {
+  "name": "夜天连看（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://so.html5.qq.com": {
+  "name": "松鹤庭沐（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.biquge7.xyz": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.haogushi88.cc": {
+  "name": "格格党",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.80zw.la": {
+  "name": "八零小说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.yetianlian.net": {
+  "name": "何以笙箫默小说电脑",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://po.net": {
+  "name": "五二书库",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "TimeoutError",
+  "consecutive_dead": 0
+ },
+ "https://www.bqquge.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://novel.html5.qq.com": {
+  "name": "腾讯阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.xinbqg.la": {
+  "name": "新百强小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.po.net": {
+  "name": "五二书库",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "TimeoutError",
+  "consecutive_dead": 0
+ },
+ "https://www.biquge5200.cc": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.sswsk.com": {
+  "name": "圣武书屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.xiaoshuo5.com": {
+  "name": "小说屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.tiandizw.com": {
+  "name": "天地中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.qirenxing.com": {
+  "name": "奇人小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.8biquge.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.ffxs8.com": {
+  "name": "饭饭小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://quanben.io": {
+  "name": "全本小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.chamabooks.net": {
+  "name": "茶马小说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.pinshuzhai.com": {
+  "name": "品书斋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.zwkan.cc": {
+  "name": "中文看辞晨",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.xbotaodz.com": {
+  "name": "快眼看书（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.shukuge.com": {
+  "name": "三六五小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.sjks88.com": {
+  "name": "手机看书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.dkmi.com": {
+  "name": "多看阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.sdxs.cc": {
+  "name": "搜读小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.qbiqus.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.shumanwu.net": {
+  "name": "书满屋网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.tzy2.com": {
+  "name": "太子爷",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.biquy.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://sjks8.cc": {
+  "name": "手机看书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.86dushu.com": {
+  "name": "八六读书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.shibashuwu.net": {
+  "name": "十八书屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.biqun.cc": {
+  "name": "笔趣小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.diyibanzhu.quest": {
+  "name": "第一版主",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.iinbqg.com": {
+  "name": "新百强小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.biquge.tv": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.alshuan.com": {
+  "name": "格格党小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.bqgcn.com": {
+  "name": "笔趣阁江",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.douyinxs.com": {
+  "name": "抖音小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://jpxs123.cc": {
+  "name": "精品小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.qiqixs.net": {
+  "name": "平板电子网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.52shuku123.cc": {
+  "name": "无奈书库",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://txt520.com": {
+  "name": "电子书五二零小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://api.sfacg.com已校验": {
+  "name": "菠萝包轻小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "http://8biquge.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.bqgcn.net": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.zhuishu.com": {
+  "name": "追书网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.wxsck.com": {
+  "name": "万相书城",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.jimixs2.com": {
+  "name": "吉米小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.duokan.com": {
+  "name": "多看阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.feifanks.com": {
+  "name": "非凡看书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "TimeoutError",
+  "consecutive_dead": 0
+ },
+ "https://www.52shuku123.org": {
+  "name": "无奈书库",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.qbiqus.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.dbxsd.com": {
+  "name": "独步小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.iidcr.com": {
+  "name": "稻草书屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.aixiashu.org": {
+  "name": "爱下书网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.lashuku.me": {
+  "name": "辣书库",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.77xs.org": {
+  "name": "七七小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.elkoparts.info": {
+  "name": "饿狼小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.xinbqg.la": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.woaisaicheshou.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.xqishuta.net": {
+  "name": "奇书网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.sto66.com": {
+  "name": "思兔阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_401",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.aixiaxsw.com": {
+  "name": "爱下书小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.biquge345.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.qq787.com": {
+  "name": "亲亲小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.yybsw.com": {
+  "name": "夜伴书屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://tiantangxiangzuoshenzhenwangyou.qwyd.net": {
+  "name": "天堂深圳（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.yetianlian.org": {
+  "name": "何以笙箫默",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.dingdianxiaoshuo.com": {
+  "name": "顶点小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://wap.powenwu3.com": {
+  "name": "脸红心跳",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.dtxsw.com": {
+  "name": "大唐小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.8kbook.com": {
+  "name": "八块小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.dcrbk.com": {
+  "name": "稻草人书屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.dyxs.net": {
+  "name": "第一小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.5859ycdh.com": {
+  "name": "五八书阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.yuanzunge.com": {
+  "name": "元尊阁小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.pinshulou.com": {
+  "name": "品书楼小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.pinshu8.com": {
+  "name": "品书小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.kuuai.com": {
+  "name": "快读网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://twshux.cc": {
+  "name": "台湾小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.seekchimp.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.luoxia123.com": {
+  "name": "落霞小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.kuaiwx.com": {
+  "name": "快文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.uukan.org": {
+  "name": "看书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_401",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.quduwx.net": {
+  "name": "去读书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.byqg.cc": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_401",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://uukanshu.cc": {
+  "name": "看书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.qunxs.com": {
+  "name": "群小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.xncwxw.net": {
+  "name": "新暖才文学网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://23.224.242.55": {
+  "name": "森林文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.biquge555.net": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.dmxs.org": {
+  "name": "耽美小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.haitangwx.com": {
+  "name": "海棠文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.xiashukan.com": {
+  "name": "下书看",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.ixsw.info": {
+  "name": "爱看小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.wangshugu.info": {
+  "name": "望书阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.baowx.com": {
+  "name": "玩文学苍茫",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.wjzxchina.com": {
+  "name": "无极书院",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.hodei.net": {
+  "name": "好读小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.biqugem.cc": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.biqige.info": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.fushuw.org": {
+  "name": "福书网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.zzdushu.com": {
+  "name": "快乐读书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.biquge.site": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.lsds.cn": {
+  "name": "连尚读书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.txt520.com": {
+  "name": "五二零同人°",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.haogushi8.cc": {
+  "name": "格格党八八",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.ik258.net": {
+  "name": "艾克小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.hongyeshuzhal.com": {
+  "name": "红叶书斋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://funs.me": {
+  "name": "放肆文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.dmxs.top": {
+  "name": "耽美小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://mip.shumw.com": {
+  "name": "书满屋网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.xs52.la": {
+  "name": "小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.swskc.com": {
+  "name": "圣武书屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.cuoceng.com": {
+  "name": "错层小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.zhonghuadiancang.com": {
+  "name": "中华典藏（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.ixsw.cc": {
+  "name": "爱看小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.wanbenxs.cc": {
+  "name": "全本小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.ffxs8.com": {
+  "name": "饭饭小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.qiuyelou.com": {
+  "name": "平板小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.23zw.org": {
+  "name": "傲世中文网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.kptxt.com": {
+  "name": "靠谱小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.dongtanxs.com": {
+  "name": "东滩小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.99sy.net": {
+  "name": "久久书院",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.aishu8.org": {
+  "name": "爱书小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.mu8.net": {
+  "name": "笔趣阁八",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.eyxsw.com": {
+  "name": "眼小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.frtxt.com": {
+  "name": "芙蓉小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.huigre.com": {
+  "name": "灰色小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.blxsw.cc": {
+  "name": "耽美小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.shuwuwu.com": {
+  "name": "书屋屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.rstxt.com": {
+  "name": "肉电子书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.biquge.xin": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://app2.motie.com": {
+  "name": "来看小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.balingtxt.com": {
+  "name": "八零电子书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.uufor.com": {
+  "name": "蚂蚁文学网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.vipsk.org": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.wanwx.com": {
+  "name": "玩文学网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.libahao22.com": {
+  "name": "篱笆好文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.yqxz.cc": {
+  "name": "言情小筑",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.biquluo.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.shuhai.com": {
+  "name": "书海小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_302",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.aishuw.com": {
+  "name": "爱书网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.xsabc.com": {
+  "name": "小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.txt520.org": {
+  "name": "辣小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.399xs.com": {
+  "name": "三九九小说-夜明空",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://wenxue.iqiyi.com": {
+  "name": "爱奇艺小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.cunshu.la": {
+  "name": "存书啦",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.biquge99.cc": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.jucewu.com": {
+  "name": "免费小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.biquluo.la": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.ttshu8.com": {
+  "name": "天天书吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.trxs.cc": {
+  "name": "同人小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.25zw.la": {
+  "name": "二五中文网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.sfacg.com": {
+  "name": "菠萝包轻小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.d9cn.cc": {
+  "name": "第九中文网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.kkanwx.com": {
+  "name": "看看文学网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "http://www.taozitxt.top": {
+  "name": "桃子小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.xyuzhaiwu10.com": {
+  "name": "新御宅屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.kk169.net": {
+  "name": "穿越小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://novel.html5.qq.com": {
+  "name": "企鹅浏览",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://book.sfacg.com": {
+  "name": "安轻小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.kk169.la": {
+  "name": "穿越小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.powanjuan.cc": {
+  "name": "破万卷吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.suduguu.com": {
+  "name": "速读谷子",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.cuoceng.org": {
+  "name": "错层小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_401",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.biduju.net": {
+  "name": "必读居",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.ijjxsxzw.com": {
+  "name": "爱久久小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.cuoceng.org": {
+  "name": "错层小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.52shuku.net": {
+  "name": "五二",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://so.html.qq.com": {
+  "name": "腾讯浏览器",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://book.washai.net": {
+  "name": "书海阁二零二六一一二九",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.aixiashu.la": {
+  "name": "爱下书吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.jhssd.com": {
+  "name": "精华书阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.jhssd.com": {
+  "name": "精华书阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://kuxsw.com": {
+  "name": "酷小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "RemoteDisconnected",
+  "consecutive_dead": 0
+ },
+ "http://www.siluke.cc": {
+  "name": "思路客",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://www.shuzhaige.com": {
+  "name": "书斋阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.aijjxs.com": {
+  "name": "久久小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://cn.zhys.tw": {
+  "name": "免费小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.bsxiaoshuo.com": {
+  "name": "笔尚小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.seying.cc": {
+  "name": "无影小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "https://z.dlxk.com": {
+  "name": "读乐星空",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://novel.html.qq.com": {
+  "name": "腾讯浏览器",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://wap.jhssd.com": {
+  "name": "精华书阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.bqgz.cc": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://m.1qxs.com": {
+  "name": "一七小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.biquge.hk": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.biqvge99.cc": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://cxb-pro.cread.com": {
+  "name": "免费追书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "https://www.qidian.com": {
+  "name": "起点中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_202",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://fqapi.komr.cn": {
+  "name": "番茄小说2",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.69shuba.com": {
+  "name": "69书吧.com",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://69shuba.cx": {
+  "name": "69书吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.sudugu.co": {
+  "name": "速读谷",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.deqixs.com": {
+  "name": "得奇小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "RemoteDisconnected",
+  "consecutive_dead": 0
+ },
+ "https://www.kuaishu5.com": {
+  "name": "快书网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://cn.ttkan.co": {
+  "name": "天天看书（优+++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.shoujix.com": {
+  "name": "手机小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.23qb.com": {
+  "name": "铅笔小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "TimeoutError",
+  "consecutive_dead": 0
+ },
+ "https://m.laikan9.com": {
+  "name": "来看文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.wcxsw.org": {
+  "name": "大文学无错小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://hetushu.com": {
+  "name": "和图书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.siluke.com": {
+  "name": "思路客",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "RemoteDisconnected",
+  "consecutive_dead": 0
+ },
+ "https://www.ddxs.com": {
+  "name": "顶点小说 ddxs",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://m.aitbooks.com": {
+  "name": "艾途小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "http://www.92xs.info": {
+  "name": "就爱文学（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.81zw2.com": {
+  "name": "八一中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.50zw.so": {
+  "name": "武林中文网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://reading.snssdk.com": {
+  "name": "番茄小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "https://api-bc.wtzw.com": {
+  "name": "七猫小说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "http://ttk.tw": {
+  "name": "天天小说（优+++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.deqixs.co": {
+  "name": "得奇小说（优+++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.deqibook.com": {
+  "name": "得奇小说（优+++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.libahao.com": {
+  "name": "篱笆文学（优+++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.libahao.com": {
+  "name": "篱笆文学（优+++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.pixiv.net/novel": {
+  "name": "蓝批小说（优+++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.pixiv.net": {
+  "name": "蓝批小说（优+++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.huanmengacg.com": {
+  "name": "幻梦轻说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://wodushu.com": {
+  "name": "我的书城（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://ttks.tw": {
+  "name": "天天小说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://api.jmlldsc.com": {
+  "name": "猫眼看书（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://download.yichnmedia.com": {
+  "name": "猫眼看书（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "http://api.lfdapengu.com": {
+  "name": "猫眼看书（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://api.lemiyigou.com": {
+  "name": "猫眼看书（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://jyapi.jyacg.com": {
+  "name": "鲸云轻说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.shencou.com": {
+  "name": "神凑轻说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://lnovel.tw": {
+  "name": "轻说百科（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.esjzone.cc": {
+  "name": "异轻纵然（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "TimeoutError",
+  "consecutive_dead": 0
+ },
+ "https://www.zhenhunxiaoshuo.com/chaxun.html": {
+  "name": "镇魂小说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://119.45.176.116:5006": {
+  "name": "全本小说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "https://vreader.vivo.com.cn": {
+  "name": "趣悦小说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "https://ggs.manmeng168.com": {
+  "name": "番薯小说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://fanqie.hnxianxin.cn": {
+  "name": "番茄小说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://m.huanxiangxs.com": {
+  "name": "幻想小说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://www.youduzw.com": {
+  "name": "有度中文（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "TimeoutError",
+  "consecutive_dead": 0
+ },
+ "https://tybook.taoyuewenhua.net": {
+  "name": "爱淘小说（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.28lu.net": {
+  "name": "二八看书（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://goway.reader.yueyouxs.com": {
+  "name": "阅友网络（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://qcbook.taoyuewenhua.net": {
+  "name": "陶越文华（优++）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://kakuyomu.jp": {
+  "name": "风扇枕说（日+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://fq-book.netsite.cc": {
+  "name": "番茄小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "RemoteDisconnected",
+  "consecutive_dead": 0
+ },
+ "https://m.zym888.com": {
+  "name": "番茄小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "RemoteDisconnected",
+  "consecutive_dead": 0
+ },
+ "http://xiaoshuo.uc.cn": {
+  "name": "阿巴小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.yodu.org/qingxiaoshuo": {
+  "name": "有度轻说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://n.novelia.cc": {
+  "name": "轻说机翻（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://69shux.co": {
+  "name": "太极小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.ttshu8.net": {
+  "name": "天天书吧（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://app.kujiang.com": {
+  "name": "酷匠网吧（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://book.mywebos.cn": {
+  "name": "国学書库（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://guoxue.wunpu.com": {
+  "name": "国学经典（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.diancang.xyz": {
+  "name": "中华典藏（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.gulongbbs.com/wuxia": {
+  "name": "古龙武侠（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.jinyongwang.net": {
+  "name": "金庸小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "TimeoutError",
+  "consecutive_dead": 0
+ },
+ "http://www.daomubiji.com": {
+  "name": "盗墓笔记（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.6mj.com": {
+  "name": "民间故事（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.yanxuanwk.com": {
+  "name": "盐选文库（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://onehu.xyz": {
+  "name": "我是盐神（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.zhonghuashici.com": {
+  "name": "中华诗词（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.gushiwen.cn": {
+  "name": "古诗文网（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.gushici.net": {
+  "name": "古诗词网（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://yz4.chaoxing.com": {
+  "name": "古典文学（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://3g.sbkk8.com": {
+  "name": "天涯知识（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.dxmwx.org": {
+  "name": "熊猫文学（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_520",
+  "consecutive_dead": 0
+ },
+ "https://www.yamibo.com/site/novel": {
+  "name": "百合爱会（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.qbxsba.com": {
+  "name": "全本小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.37yq.com": {
+  "name": "三七小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.96cbtxt.com": {
+  "name": "城堡小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.xuribook.com": {
+  "name": "旭日小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "https://m.limaogushi.com/2": {
+  "name": "狸猫故事（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.limaogushi.com/1": {
+  "name": "狸猫故事（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.limaogushi.com": {
+  "name": "狸猫故事（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.sxgread.com": {
+  "name": "书香阁子（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.nauqmf.com": {
+  "name": "风云小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.83zws.com": {
+  "name": "八三中文（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.yuedsk.com": {
+  "name": "阅读库子（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.88haoshu.com": {
+  "name": "安读书网（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "http://www.booksky.cc": {
+  "name": "快眼看书（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://reader.browser.miui.com/v2": {
+  "name": "小米阅读（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://reader.browser.miui.com": {
+  "name": "小米书城（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.shencou.com": {
+  "name": "神凑轻说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.linovel.net:443": {
+  "name": "轻之文库（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.xdxss.com": {
+  "name": "炫动小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "RemoteDisconnected",
+  "consecutive_dead": 0
+ },
+ "http://www.sfwx.com": {
+  "name": "书法小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.jjjxsw.com": {
+  "name": "爱久久网（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.juzhishuwu.com": {
+  "name": "桔纸书屋（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.yodu.org": {
+  "name": "有度中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.17bxwx.com": {
+  "name": "笔下文学（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.qiufengshuwu.com": {
+  "name": "秋风书屋（导）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://cread.com": {
+  "name": "中文万维（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.qxsw.cc": {
+  "name": "铅笔轻说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.esjzone.one": {
+  "name": "恩施轻语（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "TimeoutError",
+  "consecutive_dead": 0
+ },
+ "https://m.x700txt.com": {
+  "name": "七百小说（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.shenhuazhihou.com": {
+  "name": "神话之后（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.52dzxy.com": {
+  "name": "过期杂志（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.fx361.com": {
+  "name": "过期杂志（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://touchlife.cootekservice.com": {
+  "name": "追光阅读（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.txtduo.net": {
+  "name": "多多书院（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.qb5.io": {
+  "name": "全本小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.zwkan.com": {
+  "name": "中文看书（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://readnovelfull.com": {
+  "name": "博览群书（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.wensang.net": {
+  "name": "文桑小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.16kbook.net": {
+  "name": "商店小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.changduzw.com": {
+  "name": "五五读书（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.tushumi.cc": {
+  "name": "图书迷子（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://tongren.faloo.com": {
+  "name": "飞卢小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.43kanshu.com": {
+  "name": "四三看书（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.yanqinggang.com": {
+  "name": "言情港吧（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://www.wxdzs.net": {
+  "name": "无线电子（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_301",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.soshu8.com": {
+  "name": "搜书小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_521",
+  "consecutive_dead": 0
+ },
+ "https://m.88xiaoshuo.net": {
+  "name": "灵感小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.sudugu.org": {
+  "name": "速读谷吧（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.mayiwsk.com": {
+  "name": "蚂蚁文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.20xs.org": {
+  "name": "壹二小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_444",
+  "consecutive_dead": 0
+ },
+ "https://m.bqgcn.com": {
+  "name": "冰清小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.i25zw.com": {
+  "name": "爱爱中文（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://nav.jijia-co.com": {
+  "name": "闲看小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://ixdzs8.com": {
+  "name": "爱下电子（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.lewenge.cc": {
+  "name": "乐文阁网（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xkushu.com": {
+  "name": "三五中文（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.00shu.la": {
+  "name": "零零小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.blxs.info": {
+  "name": "八一中文（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.51shucheng.net": {
+  "name": "无忧书城（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.178yhr.com": {
+  "name": "白浅小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.qiushubang.com": {
+  "name": "求书帮吧（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.xtyxsw.org": {
+  "name": "天悦小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_444",
+  "consecutive_dead": 0
+ },
+ "https://www.jjjjxsw.com": {
+  "name": "爱久小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.qbtr.me": {
+  "name": "全本同人（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.23hh.la": {
+  "name": "爱尚小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.dameishuwang.net": {
+  "name": "大美书网（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.imayitxt.com": {
+  "name": "蚂蚁阅读（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.pilisf.com": {
+  "name": "霹雳书坊（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://api.wan123x.com": {
+  "name": "花生小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.songdalaw.com": {
+  "name": "红牛小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "http://www.wrlwx.com": {
+  "name": "双零电子（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xqb5.cc": {
+  "name": "全本小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.greentxt.net": {
+  "name": "绿色小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.biqumx.com": {
+  "name": "零点看书（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.bqgcn.net": {
+  "name": "笔趣小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.yeudusk.com": {
+  "name": "阅读书库（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.mianhuatang8.net": {
+  "name": "棉花小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://101kanshu.com": {
+  "name": "电线看书（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.erciyan.com": {
+  "name": "次元小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.23ddw.net": {
+  "name": "顶点小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://apiv2hans.aixdzs.com": {
+  "name": "爱下电子（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.gashuw.com": {
+  "name": "歌书网吧（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://wtr-lab.com": {
+  "name": "万通蜡笔（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.xxxbiquge.info": {
+  "name": "三叉小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.huoqwk.com": {
+  "name": "火球书库（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.jiumodiary.com": {
+  "name": "鸠摩搜书（导）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://ixdzs.tw": {
+  "name": "爱下电子（繁）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.dxs.tw": {
+  "name": "新读小说（繁）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://ncode.syosetu.com": {
+  "name": "爱写小说（日）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://novelnext.net": {
+  "name": "全英文学（英）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://novel.tingroom.com/wap": {
+  "name": "英文小说（英）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.yingyuxiaoshuo.com": {
+  "name": "英文小说（英）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.enread.com": {
+  "name": "英语阅读（英）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.shubang.net/book": {
+  "name": "双语小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://111.170.19.23:49998": {
+  "name": "起点中文（优+）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.qidian.com": {
+  "name": "起点男频（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://wap.faloo.com": {
+  "name": "bak㊣ 飞卢小说 #一程",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.ciyuanji.com": {
+  "name": "次元姬子（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://app.shubl.com": {
+  "name": "书耽小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.duread8.com": {
+  "name": "独阅读网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://zhuishushenqi.com": {
+  "name": "追书神器",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.shuqi.com": {
+  "name": "书旗小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_503",
+  "consecutive_dead": 0
+ },
+ "http://www.maojiuxs.com": {
+  "name": "猫九小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://dushu.baidu.com": {
+  "name": "百度小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://7xdian.com": {
+  "name": "七点小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://ubook.reader.qq.com": {
+  "name": "企鹅阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://ubook.reader.qq.com?g_f=4000001": {
+  "name": "企鹅阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://bookshelf.html5.qq.com": {
+  "name": "企鹅阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://app2.motie.com": {
+  "name": "磨铁中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://kkcc.top": {
+  "name": "看看阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.ibus233.com": {
+  "name": "哎爱巴士",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://api.doufu.me": {
+  "name": "豆腐阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://www.zongheng.com": {
+  "name": "纵横中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_500",
+  "consecutive_dead": 0
+ },
+ "https://m.zongheng.com": {
+  "name": "纵横中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_500",
+  "consecutive_dead": 0
+ },
+ "http://android.jjwxc.net": {
+  "name": "晋江文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.jjwxc.net/free": {
+  "name": "晋江文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.jjwxc.net/channel": {
+  "name": "晋江文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.jjwxc.net": {
+  "name": "晋江评论",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.tiandizw.com": {
+  "name": "天地中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.zhuishushenqi.com/chuban": {
+  "name": "追书出版",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://g.hongshu.com": {
+  "name": "红薯网站",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://h5.17k.com": {
+  "name": "中小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.zhizihuan.com": {
+  "name": "栀子欢波",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.zhangyue.com": {
+  "name": "掌阅小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.jiuhuaiwenxue.com": {
+  "name": "九怀文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://book.tiexue.net": {
+  "name": "铁血读书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://book.tiexue.net": {
+  "name": "铁血读书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://api.9yread.com": {
+  "name": "九阅小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://appi.kuwo.cn/novels/api/book": {
+  "name": "酷我小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.ciweimao.com": {
+  "name": "刺猬猫网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://search.ruochu.com": {
+  "name": "若初文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "http://www.ruochu.com": {
+  "name": "若初文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.wtzw.com": {
+  "name": "梧桐中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.azycjd.com-8": {
+  "name": "安之原创",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "http://www.bgwxc.com": {
+  "name": "布咕阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://m.yuedu.163.com": {
+  "name": "网易小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.yuedu.163.com": {
+  "name": "网易云说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.azycjd.com": {
+  "name": "安之原创",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://wap.ciweimao.com1": {
+  "name": "刺猬猫吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "http://www.jingzhi5.com": {
+  "name": "经致文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://s.sfacg.com": {
+  "name": "心轻小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://api.midukanshu.com": {
+  "name": "🎉 米读小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.xbiquwx.la": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.kk169.org": {
+  "name": "穿越小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://api.ieasou.com": {
+  "name": "宜搜小说（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://app.1001p.com": {
+  "name": "新小书亭（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.shuhaige.net": {
+  "name": "书海阁子",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_444",
+  "consecutive_dead": 0
+ },
+ "http://novel.tingroom.com": {
+  "name": "英文小说（英）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.shubang.net": {
+  "name": "双语小说（英文）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.shoujixsw.com": {
+  "name": "手机小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://novel.tingroom.com/wap/index.php": {
+  "name": "国外小说（英）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.mayitxt.org": {
+  "name": "蚂蚁阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xuanyge.com": {
+  "name": "玄幻阁吧（优）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.ltxs520.org": {
+  "name": "五角小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.suixkan.com": {
+  "name": "随心看吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "https://m.xs639.com": {
+  "name": "小说路上",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_451",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.azycjd.com-3": {
+  "name": "安之原创",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "http://www.azycjd.com-6": {
+  "name": "安之原创",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "http://www.azycjd.com-a": {
+  "name": "安之原创",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "http://www.gdbzkz.org": {
+  "name": "鬼吹灯吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.zjsw.org": {
+  "name": "爪机书屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_444",
+  "consecutive_dead": 0
+ },
+ "http://m.gashuw.com": {
+  "name": "歌书网吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.imayitxt.com": {
+  "name": "蚂蚁阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.iwurexs.com": {
+  "name": "四零二零",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.yruan.com": {
+  "name": "亿软网吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.loubiqu.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.qbxsw.com": {
+  "name": "全本小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_444",
+  "consecutive_dead": 0
+ },
+ "http://www.95dushu.net": {
+  "name": "九五书包",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.xxsy.net": {
+  "name": "潇湘书院",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.molizw.com": {
+  "name": "魔法书库",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.gebiqu.com": {
+  "name": "🍁笔趣阁⑭⑤",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://book.vik.im": {
+  "name": "阅读电子",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.xuanyge.org": {
+  "name": "玄幻阁组",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.22pq.com": {
+  "name": "武道文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.douxsw.com": {
+  "name": "抖音小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.biqusk.com": {
+  "name": "必去小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.iyruan.com": {
+  "name": "亿软网吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.siluwu.com": {
+  "name": "思路客吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.mrsdo.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.imaxreader.com": {
+  "name": "醉读小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.yingsx.com": {
+  "name": "影书小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.56zw.com": {
+  "name": "五六中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.qudushu.com": {
+  "name": "去读书⑤",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.elkoparts.net": {
+  "name": "饿狼小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.xianqihaotianmi.org": {
+  "name": "言情小说#3",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.tycqzw.la": {
+  "name": "天域小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.zjsw.org": {
+  "name": "瓜机书屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_444",
+  "consecutive_dead": 0
+ },
+ "http://m.xhytd.com": {
+  "name": "黄易小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://wujixsw.info": {
+  "name": "无极小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.77shuku.net": {
+  "name": "不拘读书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.jingwuxs.com": {
+  "name": "精武小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.xianqihaotianmi.org": {
+  "name": "言情小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.3yt.la": {
+  "name": "若雨中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.doupocangqiong.cc": {
+  "name": "斗破苍穹",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.bbiquge8.net": {
+  "name": "看书吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.tycqzw.net": {
+  "name": "天域小说️",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.xiaxs.la": {
+  "name": "手机小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.minguoqiren.org": {
+  "name": "民国奇人",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xuanyge.net": {
+  "name": "玄幻阁吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://wap.duwanjuan.info": {
+  "name": "读万卷书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xyshuk.com": {
+  "name": "三九小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.35wx.la": {
+  "name": "三五文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.yueyouxs.com": {
+  "name": "阅友小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "https://m.biqusa.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.txtshuku.org": {
+  "name": "溜达小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.bswtan.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.mhtxs.la": {
+  "name": "棉花糖说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.biquw.info": {
+  "name": "笔趣网吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xinshuge.net": {
+  "name": "橘子小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.23uswx.org": {
+  "name": "顶点小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.duwanjuan.info": {
+  "name": "读万卷书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xbiquge.la": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.liudatxt.net": {
+  "name": "溜达小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.wenxuedu.net": {
+  "name": "文学爱度",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://wap.zzs5.info": {
+  "name": "猪猪手机",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.shamoxs.com": {
+  "name": "👍 沙漠小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.cxbz958.com": {
+  "name": "鬼吹灯吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.imaxreader.com": {
+  "name": "文墨中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xbiquwx.la": {
+  "name": "笔趣小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.iwurexs.info": {
+  "name": "被电子书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.92xs.info": {
+  "name": "就爱文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.tcmaoxin.org": {
+  "name": "茂鑫小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.tadu.com": {
+  "name": "塔读小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.taozitxt.net": {
+  "name": "桃子小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.shuhaige.net": {
+  "name": "书海阁子",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_444",
+  "consecutive_dead": 0
+ },
+ "https://wap.maxreader.la": {
+  "name": "️顶点小说️",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.x33yq.org": {
+  "name": "三三言情",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_444",
+  "consecutive_dead": 0
+ },
+ "http://wap.115wx.org": {
+  "name": "玩玩文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_451",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.77shuku.la": {
+  "name": "东阳小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.bgnovel.com": {
+  "name": "言情书吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.sjwx.la": {
+  "name": "爱下",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.8kana.com": {
+  "name": "可能世界",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "TimeoutError",
+  "consecutive_dead": 0
+ },
+ "http://www.ibiquw.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.ptwxz.org": {
+  "name": "飘天文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.azycjd.com-7": {
+  "name": "安之原创",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://www.maxreader.la": {
+  "name": "文墨中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.kyxsw.org": {
+  "name": "快眼小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.xbotaodz.com": {
+  "name": "快眼看书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.i7txt.cc": {
+  "name": "✍爱奇电子书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.wsskw.com": {
+  "name": "毕电子书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.bequ6.org": {
+  "name": "必去楼子",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.quexs.com": {
+  "name": "唔缺小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_451",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.38xs.com": {
+  "name": "三八小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_444",
+  "consecutive_dead": 0
+ },
+ "http://www.xuanhuange.net": {
+  "name": "玄幻阁网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://wap.washuwx.com": {
+  "name": "凡人小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.mayitxt.org": {
+  "name": "蚂蚁阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.shuhaige.tw": {
+  "name": "书海阁小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.tangsanshu.org": {
+  "name": "唐三中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.doupocangqiong.info": {
+  "name": "斗破苍穹",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.wxshuku.info": {
+  "name": "三九小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.shucw.net": {
+  "name": "书城网包",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.shoujixs.net": {
+  "name": "手机小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.ibiquge.info": {
+  "name": "爱笔楼",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.shuhuanghuang.com": {
+  "name": "吧书荒慌",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.qbxsw.com": {
+  "name": "全本小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_444",
+  "consecutive_dead": 0
+ },
+ "http://www.kshuwx.com": {
+  "name": "笔趣阁子",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.rulianshi.la": {
+  "name": "晚怒小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://wap.ishubao.org": {
+  "name": "爱书单包",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://wap.4pan.org": {
+  "name": "永恒小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.yetianlian.cc": {
+  "name": "夜天连看",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.9191net.com": {
+  "name": "久久小说（下载）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.fbook.net": {
+  "name": "天下书盟",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.liudatxt.com": {
+  "name": "溜达小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.damixs.info": {
+  "name": "大米小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.zmccx.com": {
+  "name": "天域小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.xheiyan.info": {
+  "name": "黑岩网吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.tycqzw.com": {
+  "name": "天域小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.cxbz958.info": {
+  "name": "鬼吹灯包",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.biqusk.com": {
+  "name": "笔趣读吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.156zw.com": {
+  "name": "基本中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.biqukun.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.wenxuesk.info": {
+  "name": "无限小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.liudatxt.org": {
+  "name": "溜达小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.95shubao.info": {
+  "name": "九五书包",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.uuwx.la": {
+  "name": "悠悠文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.wujixsw.org": {
+  "name": "戊戟武侠",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.77dushu.com": {
+  "name": "读书网包",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xtangsanshu.com": {
+  "name": "唐三中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.uuwx.la": {
+  "name": "玩玩小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.ibiquge.la": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.8kana.com": {
+  "name": "看啊小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://touchlife.cootekservice.com:80": {
+  "name": "扎堆小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://api-bc.zonghengxiaoshuo.com": {
+  "name": "星空小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "https://www.janpn.net": {
+  "name": "键盘小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xmayitxt.com": {
+  "name": "蚂蚁阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.zzs5.com": {
+  "name": "猪猪书网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.iwurexs.com": {
+  "name": "四零二零",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.yruan.com": {
+  "name": "亿软网吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://wap.xuanyge.info": {
+  "name": "️玄幻阁子",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.zmccx.com": {
+  "name": "天域小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.jianpan.la": {
+  "name": "键盘小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.2kxs.info": {
+  "name": "尾小说网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "http://www.heiyan.info": {
+  "name": "黑炎小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://wap.xuanyge.org": {
+  "name": "玄幻阁网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.dandanwx.com": {
+  "name": "华东看书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.bgnovel.com": {
+  "name": "言情小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://t.shuqi.com": {
+  "name": "书旗小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.biqusa.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.biqusa.com": {
+  "name": "笔趣小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.zzs5.info": {
+  "name": "猪猪书网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.wrlwx.com": {
+  "name": "电子书陆",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xshuquge.net": {
+  "name": "书趣阁吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.tycqxs.com": {
+  "name": "天域小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://wap.115wx.cc": {
+  "name": "次呀文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_451",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.yinyangdailiren.org": {
+  "name": "阴阳代理",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.mayiwxw.com": {
+  "name": "笔趣阁吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.23hh.la": {
+  "name": "爱尚小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://wap.sjwx.info": {
+  "name": "手机小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.ujxs.com": {
+  "name": "悠久小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://api.book.bookld.com": {
+  "name": "乐读小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.iwurexs.net": {
+  "name": "包电子书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.elkoparts.com": {
+  "name": "饿狼小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.wrltxt.com": {
+  "name": "啦电子书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.xhwx6.com": {
+  "name": "玄幻文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_451",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.pfwx.com": {
+  "name": "平凡文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://api.ieasou.com": {
+  "name": "宜搜小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.xuankuks.com": {
+  "name": "玄幻阁吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.xiaxs.la": {
+  "name": "文档小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://wap.biquluo.info": {
+  "name": "壁落小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.4xiaoshuo.info": {
+  "name": "年代小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.cqzww.com": {
+  "name": "传奇中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.wenxue88.com": {
+  "name": "文学吧包",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.ishubao.org": {
+  "name": "爱书不包",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.yunxs.info": {
+  "name": "云中书库",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.yruan.com": {
+  "name": "亿软小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.douyinxs.com": {
+  "name": "抖音小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.x23us.us": {
+  "name": "顶点小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.xhytd.com": {
+  "name": "黄易小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.blxs.la": {
+  "name": "八一中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.3yt.com": {
+  "name": "若雨中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://wap.ibiquge.la": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.x2552.com": {
+  "name": "吾爱文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "RemoteDisconnected",
+  "consecutive_dead": 0
+ },
+ "http://www.wsskw.com": {
+  "name": "嘛电子书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.cread.com": {
+  "name": "中文书城",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://api.xingliangglobal.com": {
+  "name": "丁丁小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xduqu.com": {
+  "name": "读趣网站",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xxtxt.com": {
+  "name": "星星小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://wechat.idejian.com": {
+  "name": "得间小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.pan5.net*": {
+  "name": "梦幻小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://wap.56shuku.info": {
+  "name": "五六书库",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.ibiquges.com": {
+  "name": "香书小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.wurexs.com": {
+  "name": "耳电子书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.xbiquge.la": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.mhtwx.la": {
+  "name": "花糖小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xbiquzw.com": {
+  "name": "笔尖中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://xgmf.zuanqianyi.com": {
+  "name": "西瓜小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "http://wap.dawensk.com": {
+  "name": "达文小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.cxinbz.com": {
+  "name": "橘子小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.heiyan.org": {
+  "name": "黑岩阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://novelapi.baidu.com": {
+  "name": "百度小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "http://www.xbiquge.laa": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "http://m.tingroom.com": {
+  "name": "英语资源（技巧）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.39txt.com": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.shubl.com": {
+  "name": "㊣ 书耽  #一程1101",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.mayitxt.com": {
+  "name": "蚂蚁阅读",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.soduzw.com": {
+  "name": "搜读中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.zwduxs.com": {
+  "name": "八一中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.wurexs.com": {
+  "name": "电子书壹",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.gebiqu.com": {
+  "name": "阁笔趣网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.ujxsw.net": {
+  "name": "悠久小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.umiwx.com": {
+  "name": "武道文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://wiki.biligame.com/skyrim": {
+  "name": "上古卷轴",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://lgqm.huijiwiki.com/wiki": {
+  "name": "临高启明",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.iwurexs.net": {
+  "name": "爱电子书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xiaxs.la": {
+  "name": "手机小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.yetianlian.info": {
+  "name": "小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.xiaoshuoge.org": {
+  "name": "鱼鱼小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.biquzw.info": {
+  "name": "笔趣阁",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://api.anwaben.com": {
+  "name": "顶点小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.duwanjuan.info": {
+  "name": "读万卷书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.bbiquge8.net": {
+  "name": "安看书吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.dingdianxs.la": {
+  "name": "顶点小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.ixiatxt.com": {
+  "name": "手机小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.kandzww.com": {
+  "name": "看点小说（登录）",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.yunxs.cc": {
+  "name": "云中书库",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.azycjd.com-2": {
+  "name": "安之原创",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "dns_not_found",
+  "consecutive_dead": 1
+ },
+ "https://m.00shu.la": {
+  "name": "零零小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://fu44.pw": {
+  "name": "逆鳞小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://zjsw.org": {
+  "name": "爪机书屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_444",
+  "consecutive_dead": 0
+ },
+ "http://m.yetianlian.la": {
+  "name": "何以笙箫",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.95shubao.cc": {
+  "name": "九五书包",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.laidudu.com": {
+  "name": "来读读破",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.ujxsw.com": {
+  "name": "悠久小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.iwurexs.com": {
+  "name": "唔电子书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://fapi.fanxxs.com": {
+  "name": "繁星小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.shuhuanghuang.com": {
+  "name": "优书荒子",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.anshuge.com": {
+  "name": "顶点小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://wap.s288.org": {
+  "name": "爱尚",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "dead",
+  "last_evidence": "http_404",
+  "consecutive_dead": 1
+ },
+ "http://www.minguoqiren.net": {
+  "name": "民国奇人",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.banwenwu.com": {
+  "name": "爱搬文屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.linovel.net": {
+  "name": "轻之文库",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.ibiquzw.org": {
+  "name": "笔趣中文",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.minguoqiren.org": {
+  "name": "民国奇人",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://wap.yingsx.com": {
+  "name": "影书小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.95shubao.la": {
+  "name": "九五书包",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.yetianlian.la": {
+  "name": "夜天连看",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.cxbz958.org": {
+  "name": "鬼吹灯吧",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.jwdushu.com": {
+  "name": "九五小说#南笙21.0101",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.xtyxsw.org": {
+  "name": "天悦小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "http_444",
+  "consecutive_dead": 0
+ },
+ "https://m.xyushuwu.me": {
+  "name": "新御书屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.qudushu.org": {
+  "name": "去读书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://book.sfacg.com": {
+  "name": "SF轻小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.xuankuge.com": {
+  "name": "玄幻阁子",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.xheiyan.info": {
+  "name": "xheiyan黑岩阅读pc",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.sfacg.com": {
+  "name": "轻小说钱",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.xxsy.net": {
+  "name": "潇湘书院",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.douhuawenxue.com": {
+  "name": "豆花文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://www.ailewx.com": {
+  "name": "爱乐文学",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://m.92dxs.org": {
+  "name": "爱读小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://www.weilaitianwang.info": {
+  "name": "未来天王",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://www.wanqiuwx.com": {
+  "name": "晚秋中文网",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://m.ibiquge.info": {
+  "name": "爱笔楼",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.lcread.com": {
+  "name": "连城读书",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "http://m.pingshuku.com": {
+  "name": "礼物书库",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "http://m.xiaxs.la": {
+  "name": "txt小说",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.ymxshuwu.com": {
+  "name": "墨轩书屋",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "unknown",
+  "last_evidence": "URLError",
+  "consecutive_dead": 0
+ },
+ "https://www.hongxiu.com": {
+  "name": "红袖添香",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "ok",
+  "last_evidence": "http_200",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ },
+ "https://twkan.com": {
+  "name": "台灣小說網 twkan",
+  "first_seen": "2026-12-25T01:11:18Z",
+  "last_seen": "2026-12-25T01:11:18Z",
+  "last_probe": "restricted",
+  "last_evidence": "http_403",
+  "consecutive_dead": 0,
+  "last_ok": "2026-12-25T01:11:18Z"
+ }
+}
