@@ -11,10 +11,13 @@
 https://raw.githubusercontent.com/hhytt284/legado-book-sources/main/dist/book-sources.json
 ```
 
-国内访问 GitHub Raw 慢时用 jsDelivr 镜像（内容相同，缓存延迟几小时）：
+国内访问 GitHub Raw 慢时用镜像（内容相同，CDN 缓存可能延迟几小时；2026-12-25 实测均可达且为最新版）：
 
 ```
 https://cdn.jsdelivr.net/gh/hhytt284/legado-book-sources@main/dist/book-sources.json
+https://fastly.jsdelivr.net/gh/hhytt284/legado-book-sources@main/dist/book-sources.json
+https://gcore.jsdelivr.net/gh/hhytt284/legado-book-sources@main/dist/book-sources.json
+https://cdn.statically.io/gh/hhytt284/legado-book-sources/main/dist/book-sources.json
 ```
 
 也可以下载 `dist/book-sources.json` 后在 App 里**本地导入**。反复导入同一地址即可更新到最新版，App 会自己合并去重，不会越导越多。
