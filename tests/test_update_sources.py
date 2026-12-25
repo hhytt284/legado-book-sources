@@ -10,6 +10,8 @@ import update_sources as us  # noqa: E402
 FILTER_CFG = {
     "exclude_group_keywords": ["漫画", "听书", "有声", "影视", "视频", "音乐"],
     "block_keywords": ["破解", "全解锁"],
+    "login_keywords": ["需登录", "登录后", "验证码", "人机验证", "cloudflare"],
+    "login_negations": ["无需登录", "免登录", "无需验证", "无验证码"],
 }
 
 
@@ -106,6 +108,36 @@ class IsUsableShapeTest(unittest.TestCase):
         )
         self.assertFalse(ok)
         self.assertTrue(reason.startswith("blocked_keyword"))
+
+
+    def test_login_url_rejected(self):
+        ok, reason = us.is_usable_shape(
+            make_source(loginUrl="https://example.com/login"), FILTER_CFG
+        )
+        self.assertFalse(ok)
+        self.assertTrue(reason.startswith("login_or_verification"))
+
+    def test_login_ui_rejected(self):
+        ok, _ = us.is_usable_shape(make_source(loginUi="webView"), FILTER_CFG)
+        self.assertFalse(ok)
+
+    def test_login_keyword_in_comment_rejected(self):
+        ok, _ = us.is_usable_shape(
+            make_source(bookSourceComment="需登录后阅读"), FILTER_CFG
+        )
+        self.assertFalse(ok)
+
+    def test_captcha_keyword_rejected(self):
+        ok, _ = us.is_usable_shape(
+            make_source(bookSourceComment="搜索要过验证码"), FILTER_CFG
+        )
+        self.assertFalse(ok)
+
+    def test_no_login_needed_kept(self):
+        ok, reason = us.is_usable_shape(
+            make_source(bookSourceComment="无需登录，无验证码"), FILTER_CFG
+        )
+        self.assertTrue(ok, reason)
 
 
 class DedupeTest(unittest.TestCase):

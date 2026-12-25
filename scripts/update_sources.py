@@ -140,6 +140,16 @@ def is_usable_shape(source, cfg_filter: dict) -> tuple[bool, str]:
     for kw in cfg_filter.get("block_keywords", []):
         if kw.lower() in name.lower() or kw.lower() in comment.lower():
             return False, f"blocked_keyword:{kw}"
+    # 需要登录 / 人机验证的源一律去掉（用户 2026-12-25 要求）
+    for field in ("loginUrl", "loginUi", "loginCheckJs"):
+        if str(source.get(field) or "").strip():
+            return False, f"login_or_verification:{field}"
+    text = f"{name}\n{comment}".lower()
+    for neg in cfg_filter.get("login_negations", []):
+        text = text.replace(neg.lower(), "")
+    for kw in cfg_filter.get("login_keywords", []):
+        if kw.lower() in text:
+            return False, f"login_or_verification:{kw}"
     rule_search = source.get("ruleSearch") or {}
     rule_toc = source.get("ruleToc") or {}
     rule_content = source.get("ruleContent") or {}
@@ -236,8 +246,11 @@ def collect(cfg: dict) -> tuple[list[dict], list[dict]]:
             continue
         data = fetch_json(up["url"])
         kept = 0
+        excluded_login = 0
         for src in data:
-            ok, _ = is_usable_shape(src, cfg.get("filter", {}))
+            ok, reason = is_usable_shape(src, cfg.get("filter", {}))
+            if not ok and reason.startswith("login_or_verification"):
+                excluded_login += 1
             if ok:
                 src = dict(src)
                 src["_priority"] = up.get("priority", 999)
@@ -245,7 +258,8 @@ def collect(cfg: dict) -> tuple[list[dict], list[dict]]:
                 candidates.append(src)
                 kept += 1
         upstream_report.append(
-            {"name": up["name"], "url": up["url"], "fetched": len(data), "kept": kept}
+            {"name": up["name"], "url": up["url"], "fetched": len(data), "kept": kept,
+             "excluded_login_or_verification": excluded_login}
         )
         print(f"[上游] {up['name']}: 抓到 {len(data)} 条，结构合格 {kept} 条")
     if CUSTOM_DIR.exists():
@@ -254,8 +268,11 @@ def collect(cfg: dict) -> tuple[list[dict], list[dict]]:
             if isinstance(data, dict):
                 data = [data]
             kept = 0
+            excluded_login = 0
             for src in data:
-                ok, _ = is_usable_shape(src, cfg.get("filter", {}))
+                ok, reason = is_usable_shape(src, cfg.get("filter", {}))
+                if not ok and reason.startswith("login_or_verification"):
+                    excluded_login += 1
                 if ok:
                     src = dict(src)
                     src["_priority"] = 0  # 本地自维护源最优先
@@ -263,7 +280,8 @@ def collect(cfg: dict) -> tuple[list[dict], list[dict]]:
                     candidates.append(src)
                     kept += 1
             upstream_report.append(
-                {"name": f"custom/{path.name}", "url": "", "fetched": len(data), "kept": kept}
+                {"name": f"custom/{path.name}", "url": "", "fetched": len(data), "kept": kept,
+                 "excluded_login_or_verification": excluded_login}
             )
             print(f"[本地] {path.name}: {len(data)} 条，结构合格 {kept} 条")
     return candidates, upstream_report
@@ -383,6 +401,9 @@ def main() -> int:
         "added_count": len(added),
         "removed_count": len(gone),
         "probe_sites": probe_summary,
+        "excluded_login_or_verification": sum(
+            up.get("excluded_login_or_verification", 0) for up in upstream_report
+        ),
         "upstreams": upstream_report,
         "content_hash": hashlib.sha256(
             json.dumps(kept_public, ensure_ascii=False, sort_keys=True).encode()
@@ -411,6 +432,7 @@ def render_report_md(report: dict, removed: list[dict]) -> str:
         f"- 合集总数：**{report['total']}** 条（上周 {report['previous_total']} 条）",
         f"- 本周新增：{report['added_count']} 条；移除：{report['removed_count']} 条",
         f"- 探活站点分类：{report['probe_sites']}",
+        f"- 因需要登录/验证去掉：{report.get('excluded_login_or_verification', 0)} 条",
         "",
         "## 上游",
         "",
